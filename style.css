@@ -145,9 +145,7 @@ p{color:var(--ink-m);max-width:62ch}
 }
 .hero-img-wrap{
   position:absolute;inset:0;
-  background:url('7.png') center/cover no-repeat;
-  transform:scale(1.04);
-  animation:heroZoom 18s ease-in-out infinite alternate;
+  background:linear-gradient(160deg, var(--paper-light) 0%, var(--paper) 55%, var(--paper-panel) 100%);
 }
 @keyframes heroZoom{from{transform:scale(1.04)}to{transform:scale(1.08)}}
 
@@ -447,3 +445,6 @@ p{color:var(--ink-m);max-width:62ch}
   .gi-hero{grid-column:span 1}
   .hero-title{font-size:2.1rem}
 }
+
+/* Ajuste: esconder legendas sobre as imagens da galeria */
+.g-label{display:none!important;}
