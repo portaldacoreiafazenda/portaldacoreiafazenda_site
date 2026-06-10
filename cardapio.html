@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Cardápio — Portal da Coreia</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header" id="siteHeader">
+  <a href="index.html" class="hdr-logo">
+    <img src="imagens/logo-flower.jpg" alt="Portal da Coreia" class="logo-img"/>
+    <div class="logo-words">
+      <span class="lw-main">Portal da Coreia</span>
+      <span class="lw-ko">대통 · 한식</span>
+    </div>
+  </a>
+  <nav class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="cardapio.html" class="active">Cardápio</a>
+    <a href="contato.html">Contato</a>
+  </nav>
+  <button class="nav-toggle" id="navToggle" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+<nav class="nav-mobile" id="navMobile">
+  <button class="close-btn" id="navClose">✕</button>
+  <a href="index.html">Home</a>
+  <a href="cardapio.html">Cardápio</a>
+  <a href="contato.html">Contato</a>
+</nav>
+
+<!-- HERO DO CARDÁPIO -->
+<div class="menu-page-header">
+  <span class="sec-label">한국 음식 · Culinária Coreana</span>
+  <div class="gold-rule gold-rule--c" style="justify-content:center;max-width:200px;margin:.3rem auto 1rem;"><span>✦</span></div>
+  <h1>Nosso Cardápio</h1>
+  <p style="margin:.6rem auto 0;font-size:.93rem;font-weight:300;letter-spacing:.06em;color:var(--ink-s);text-align:center;">
+    Sabores autênticos da Coreia — preparados com tradição e carinho
+  </p>
+</div>
+
+<!-- ═══ APERITIVOS — grid 2×2 estilo PDF ═══
+     SUBSTITUIR: .dish-img img → fotos reais dos pratos
+     (adicione as imagens na pasta imagens/ com os nomes abaixo)
+-->
+<div class="mcat-block sec-alt">
+  <div class="mcat-aside">
+    <span class="ko-vert">안주류</span>
+    <span class="pt-vert">Aperitivo</span>
+  </div>
+  <div class="mcat-inner">
+    <div class="mpanel">
+      <!-- Borboleta decorativa -->
+      <div class="butterfly-wrap" style="top:58%;right:7%;position:absolute;">
+        <svg width="32" height="26" viewBox="0 0 44 36" fill="none">
+          <path d="M22 18 C16 8,2 4,2 12 C2 20,14 22,22 18Z" fill="#c8d0c8" stroke="#4A9090" stroke-width=".8" opacity=".55"/>
+          <path d="M22 18 C28 8,42 4,42 12 C42 20,30 22,22 18Z" fill="#d8d0b8" stroke="#8A9080" stroke-width=".8" opacity=".55"/>
+          <path d="M22 18 C17 24,4 28,6 34 C10 36,20 28,22 22Z" fill="#c8c8d0" stroke="#7A8078" stroke-width=".8" opacity=".45"/>
+          <path d="M22 18 C27 24,40 28,38 34 C34 36,24 28,22 22Z" fill="#d0c8b0" stroke="#8A8068" stroke-width=".8" opacity=".45"/>
+          <line x1="22" y1="14" x2="22" y2="26" stroke="#5A4030" stroke-width=".8"/>
+        </svg>
+      </div>
+
+      <div class="mgrid2 reveal">
+        <!-- 01 Haemul Pajeon -->
+        <div class="dish-card">
+          <div class="dish-img">
+            <!-- SUBSTITUIR: <img src="imagens/haemul-pajeon.jpg" alt="Haemul Pajeon"/> -->
+            <span class="dish-img-ph">foto</span>
+            <span class="dish-num nbadge">01</span>
+          </div>
+          <span class="dish-ko">해물파전</span>
+          <span class="dish-pt">Haemul Pajeon</span>
+          <span class="dish-portion">1인분</span>
+          <span class="dish-price">R$100,00</span>
+        </div>
+        <!-- 02 Anchova -->
+        <div class="dish-card">
+          <div class="dish-img">
+            <span class="dish-img-ph">foto</span>
+            <span class="dish-num nbadge">02</span>
+          </div>
+          <span class="dish-ko">안쇼바구이</span>
+          <span class="dish-pt">Anchova Grelhada</span>
+          <span class="dish-portion">1인분</span>
+          <span class="dish-price">R$100,00</span>
+        </div>
+        <!-- 03 Bossam -->
+        <div class="dish-card">
+          <div class="dish-img">
+            <span class="dish-img-ph">foto</span>
+            <span class="dish-num nbadge">03</span>
+          </div>
+          <span class="dish-ko">보쌈</span>
+          <span class="dish-pt">Bossam</span>
+          <span class="dish-portion">1인분</span>
+          <span class="dish-price">R$100,00</span>
+        </div>
+        <!-- 04 Sundae -->
+        <div class="dish-card">
+          <div class="dish-img">
+            <span class="dish-img-ph">foto</span>
+            <span class="dish-num nbadge">04</span>
+          </div>
+          <span class="dish-ko">순대</span>
+          <span class="dish-pt">Sundae</span>
+          <span class="dish-portion">1인분</span>
+          <span class="dish-price">R$100,00</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ CALDEIRADAS ═══ -->
+<div class="mcat-block">
+  <div class="mcat-aside">
+    <span class="ko-vert">전결류</span>
+    <span class="pt-vert">Caldeirada</span>
+  </div>
+  <div class="mcat-inner">
+    <div class="mpanel">
+      <div class="butterfly-wrap" style="top:54%;right:8%;position:absolute;">
+        <svg width="36" height="29" viewBox="0 0 44 36" fill="none">
+          <path d="M22 18 C16 8,2 4,2 12 C2 20,14 22,22 18Z" fill="#d0d8c8" stroke="#4A9090" stroke-width=".8" opacity=".6"/>
+          <path d="M22 18 C28 8,42 4,42 12 C42 20,30 22,22 18Z" fill="#d8c8b8" stroke="#8A9080" stroke-width=".8" opacity=".6"/>
+          <path d="M22 18 C17 24,4 28,6 34 C10 36,20 28,22 22Z" fill="#c8c8c8" stroke="#7A8080" stroke-width=".8" opacity=".5"/>
+          <path d="M22 18 C27 24,40 28,38 34 C34 36,24 28,22 22Z" fill="#d0c8b0" stroke="#8A8068" stroke-width=".8" opacity=".5"/>
+          <line x1="22" y1="14" x2="22" y2="26" stroke="#5A4030" stroke-width=".8"/>
+        </svg>
+      </div>
+      <div class="mgrid2 reveal">
+        <div class="dish-card">
+          <div class="dish-img">
+            <!-- SUBSTITUIR: <img src="imagens/bulgogi-jeongol.jpg" alt="Bulgogi Jeongol"/> -->
+            <span class="dish-img-ph">foto</span>
+            <span class="dish-num nbadge">01</span>
+          </div>
+          <span class="dish-ko">불고기 전골</span>
+          <span class="dish-pt">Bulgogi Jeongol</span>
+          <span class="dish-portion">2인분</span>
+          <span class="dish-price">R$200,00</span>
+        </div>
+        <div class="dish-card">
+          <div class="dish-img">
+            <span class="dish-img-ph">foto</span>
+            <span class="dish-num nbadge">02</span>
+          </div>
+          <span class="dish-ko">해물 전골</span>
+          <span class="dish-pt">Haemul Jeongol</span>
+          <span class="dish-portion">2인분</span>
+          <span class="dish-price">R$200,00</span>
+        </div>
+        <div class="dish-card">
+          <div class="dish-img">
+            <span class="dish-img-ph">foto</span>
+            <span class="dish-num nbadge">03</span>
+          </div>
+          <span class="dish-ko">부대찌게</span>
+          <span class="dish-pt">Budae Jjigae</span>
+          <span class="dish-portion">2인분</span>
+          <span class="dish-price">R$200,00</span>
+        </div>
+        <div class="dish-card">
+          <div class="dish-img">
+            <span class="dish-img-ph">foto</span>
+            <span class="dish-num nbadge">04</span>
+          </div>
+          <span class="dish-ko">만두 전골</span>
+          <span class="dish-pt">Mandu Jeongol</span>
+          <span class="dish-portion">2인분</span>
+          <span class="dish-price">R$200,00</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ ENSOPADOS ═══ -->
+<div class="mcat-block sec-alt">
+  <div class="mcat-aside">
+    <span class="ko-vert">찌개류</span>
+    <span class="pt-vert">Ensopado</span>
+  </div>
+  <div class="mcat-inner">
+    <div class="mpanel">
+      <div class="mgrid2 reveal">
+        <div class="dish-card">
+          <div class="dish-img">
+            <span class="dish-img-ph">foto</span>
+            <span class="dish-num nbadge">01</span>
+          </div>
+          <span class="dish-ko">된장찌개</span>
+          <span class="dish-pt">Doenjang Jjigae</span>
+          <span class="dish-portion">1인분</span>
+          <span class="dish-price">R$100,00</span>
+        </div>
+        <div class="dish-card">
+          <div class="dish-img">
+            <span class="dish-img-ph">foto</span>
+            <span class="dish-num nbadge">02</span>
+          </div>
+          <span class="dish-ko">고추장찌개</span>
+          <span class="dish-pt">Gochujang Jjigae</span>
+          <span class="dish-portion">1인분</span>
+          <span class="dish-price">R$100,00</span>
+        </div>
+        <div class="dish-card">
+          <div class="dish-img">
+            <span class="dish-img-ph">foto</span>
+            <span class="dish-num nbadge">03</span>
+          </div>
+          <span class="dish-ko">순두부찌개</span>
+          <span class="dish-pt">Sundubu Jjigae</span>
+          <span class="dish-portion">1인분</span>
+          <span class="dish-price">R$100,00</span>
+        </div>
+        <div class="dish-card">
+          <div class="dish-img">
+            <span class="dish-img-ph">foto</span>
+            <span class="dish-num nbadge">04</span>
+          </div>
+          <span class="dish-ko">김치찌개</span>
+          <span class="dish-pt">Kimchi Jjigae</span>
+          <span class="dish-portion">1인분</span>
+          <span class="dish-price">R$100,00</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ CHURRASCO — lista estilo Carnes PDF, com foto real do bulgogi ═══ -->
+<div class="mcat-block">
+  <div style="text-align:center;margin-bottom:2rem;">
+    <span class="sec-label">고기류</span>
+    <div class="gold-rule gold-rule--c" style="justify-content:center;max-width:160px;margin:.3rem auto 0;"><span>✦</span></div>
+    <h2 style="margin-top:.3rem;">Churrasco Coreano</h2>
+    <p style="text-align:center;margin:0 auto;">고기류 · Churrasco I Barbecue — Grelhados à mesa</p>
+  </div>
+
+  <div class="mpanel reveal">
+    <div class="mlist">
+      <!-- Bulgogi — usando foto real -->
+      <div class="mlist-row">
+        <span class="nbadge">01</span>
+        <div class="mlist-img">
+          <!-- Foto real do bulgogi do Portal da Coreia -->
+          <img src="imagens/bulgogi.jpg" alt="Bulgogi"/>
+        </div>
+        <div><div class="mlist-ko">불고기</div><div class="mlist-pt">Bulgogi</div></div>
+        <span class="mlist-dash"></span>
+        <span class="mlist-por">1인분</span>
+        <span class="mlist-pr">R$100,00</span>
+      </div>
+      <!-- Yangnyeom Galbi -->
+      <div class="mlist-row">
+        <span class="nbadge">02</span>
+        <div class="mlist-img"><span class="mlist-img-ph">foto</span></div>
+        <div><div class="mlist-ko">양념갈비</div><div class="mlist-pt">Yangnyeom Galbi</div></div>
+        <span class="mlist-dash"></span>
+        <span class="mlist-por">1인분</span>
+        <span class="mlist-pr">R$100,00</span>
+      </div>
+      <!-- Kkot-deung-sim -->
+      <div class="mlist-row">
+        <span class="nbadge">03</span>
+        <div class="mlist-img"><span class="mlist-img-ph">foto</span></div>
+        <div><div class="mlist-ko">꽃등심</div><div class="mlist-pt">Kkot-deung-sim</div></div>
+        <span class="mlist-dash"></span>
+        <span class="mlist-por">1인분</span>
+        <span class="mlist-pr">R$100,00</span>
+      </div>
+      <!-- Usol -->
+      <div class="mlist-row">
+        <span class="nbadge">04</span>
+        <div class="mlist-img"><span class="mlist-img-ph">foto</span></div>
+        <div><div class="mlist-ko">혀밑 (우설)</div><div class="mlist-pt">Usol</div></div>
+        <span class="mlist-dash"></span>
+        <span class="mlist-por">1인분</span>
+        <span class="mlist-pr">R$100,00</span>
+      </div>
+      <!-- Samgyeopsal -->
+      <div class="mlist-row">
+        <span class="nbadge">05</span>
+        <div class="mlist-img"><span class="mlist-img-ph">foto</span></div>
+        <div><div class="mlist-ko">삼겹살</div><div class="mlist-pt">Samgyeopsal</div></div>
+        <span class="mlist-dash"></span>
+        <span class="mlist-por">1인분</span>
+        <span class="mlist-pr">R$100,00</span>
+      </div>
+      <!-- Daeji Galbi apimentado -->
+      <div class="mlist-row">
+        <span class="nbadge">06</span>
+        <div class="mlist-img"><span class="mlist-img-ph">foto</span></div>
+        <div><div class="mlist-ko">돼지 갈비 (고추장양념)</div><div class="mlist-pt">Daeji Galbi (Apimentado)</div></div>
+        <span class="mlist-dash"></span>
+        <span class="mlist-por">1인분</span>
+        <span class="mlist-pr">R$100,00</span>
+      </div>
+      <!-- Daeji Galbi suave -->
+      <div class="mlist-row">
+        <span class="nbadge">07</span>
+        <div class="mlist-img"><span class="mlist-img-ph">foto</span></div>
+        <div><div class="mlist-ko">돼지 갈비 (간장양념)</div><div class="mlist-pt">Daeji Galbi (Suave)</div></div>
+        <span class="mlist-dash"></span>
+        <span class="mlist-por">1인분</span>
+        <span class="mlist-pr">R$100,00</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ BEBIDAS NÃO ALCOÓLICAS — 2 colunas exato do PDF ═══ -->
+<div class="mcat-block sec-alt">
+  <div class="mcat-aside">
+    <span class="ko-vert">음료</span>
+    <span class="pt-vert">Bebida</span>
+  </div>
+  <div class="mcat-inner">
+    <div class="mpanel">
+      <div class="drink2col reveal">
+        <div class="drink-row"><span class="nbadge">01</span><span class="drink-name">Coca Cola</span><span class="drink-pr">R$12,00</span></div>
+        <div class="drink-row"><span class="nbadge">09</span><span class="drink-name">Soda</span><span class="drink-pr">R$12,00</span></div>
+        <div class="drink-row"><span class="nbadge">02</span><span class="drink-name">Coca Zero</span><span class="drink-pr">R$12,00</span></div>
+        <div class="drink-row"><span class="nbadge">10</span><span class="drink-name">Sprite</span><span class="drink-pr">R$12,00</span></div>
+        <div class="drink-row"><span class="nbadge">03</span><span class="drink-name">Guaraná</span><span class="drink-pr">R$12,00</span></div>
+        <div class="drink-row"><span class="nbadge">11</span><span class="drink-name">Fanta Uva</span><span class="drink-pr">R$12,00</span></div>
+        <div class="drink-row"><span class="nbadge">04</span><span class="drink-name">Guaraná Zero</span><span class="drink-pr">R$12,00</span></div>
+        <div class="drink-row"><span class="nbadge">12</span><span class="drink-name">Fanta Laranja</span><span class="drink-pr">R$12,00</span></div>
+        <div class="drink-row"><span class="nbadge">05</span><span class="drink-name">Tônica</span><span class="drink-pr">R$12,00</span></div>
+        <div class="drink-row"><span class="nbadge">13</span><span class="drink-name">H2O Limão</span><span class="drink-pr">R$15,00</span></div>
+        <div class="drink-row"><span class="nbadge">06</span><span class="drink-name">Tônica Zero</span><span class="drink-pr">R$12,00</span></div>
+        <div class="drink-row"><span class="nbadge">14</span><span class="drink-name">H2O Limoneto</span><span class="drink-pr">R$15,00</span></div>
+        <div class="drink-row"><span class="nbadge">07</span><span class="drink-name">Citrus</span><span class="drink-pr">R$12,00</span></div>
+        <div class="drink-row"><span class="nbadge">15</span><span class="drink-name">Chá Gelado Limão</span><span class="drink-pr">R$12,00</span></div>
+        <div class="drink-row"><span class="nbadge">08</span><span class="drink-name">Citrus Zero</span><span class="drink-pr">R$12,00</span></div>
+        <div class="drink-row"><span class="nbadge">16</span><span class="drink-name">Chá Gelado Pêssego</span><span class="drink-pr">R$12,00</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ BEBIDAS ALCOÓLICAS ═══ -->
+<div class="mcat-block">
+  <div class="mcat-aside">
+    <span class="ko-vert">주류</span>
+    <span class="pt-vert">Bebida</span>
+  </div>
+  <div class="mcat-inner">
+    <div class="mpanel">
+      <div class="butterfly-wrap" style="top:50%;right:7%;position:absolute;">
+        <svg width="34" height="27" viewBox="0 0 44 36" fill="none">
+          <path d="M22 18 C16 8,2 4,2 12 C2 20,14 22,22 18Z" fill="#c8d0d0" stroke="#4A9090" stroke-width=".8" opacity=".5"/>
+          <path d="M22 18 C28 8,42 4,42 12 C42 20,30 22,22 18Z" fill="#d8d0c0" stroke="#8A9090" stroke-width=".8" opacity=".5"/>
+          <path d="M22 18 C17 24,4 28,6 34 C10 36,20 28,22 22Z" fill="#c8c8d0" stroke="#6A8080" stroke-width=".8" opacity=".4"/>
+          <path d="M22 18 C27 24,40 28,38 34 C34 36,24 28,22 22Z" fill="#d0c8b8" stroke="#8A8070" stroke-width=".8" opacity=".4"/>
+          <line x1="22" y1="14" x2="22" y2="26" stroke="#5A4030" stroke-width=".8"/>
+        </svg>
+      </div>
+      <div class="alclist reveal">
+        <div class="alc-row">
+          <span class="nbadge">01</span>
+          <div class="alc-bottle"><span style="font-size:.52rem;color:var(--paper-border);">foto</span></div>
+          <div><div class="alc-ko">소주 (참이슬)</div><div class="alc-detail">Soju — Chamisul</div></div>
+          <span class="mlist-pr">R$60,00</span>
+        </div>
+        <div class="alc-row">
+          <span class="nbadge">02</span>
+          <div class="alc-bottle"><span style="font-size:.52rem;color:var(--paper-border);">foto</span></div>
+          <div><div class="alc-ko">소주 (처음처럼)</div><div class="alc-detail">Soju — Cheoeum Cheoreom</div></div>
+          <span class="mlist-pr">R$60,00</span>
+        </div>
+        <div class="alc-row">
+          <span class="nbadge">03</span>
+          <div class="alc-bottle"><span style="font-size:.52rem;color:var(--paper-border);">foto</span></div>
+          <div><div class="alc-ko">화요 (25° · 500ml)</div><div class="alc-detail">Hwayo Premium</div></div>
+          <span class="mlist-pr">R$180,00</span>
+        </div>
+        <div class="alc-row">
+          <span class="nbadge">04</span>
+          <div class="alc-bottle"><span style="font-size:.52rem;color:var(--paper-border);">foto</span></div>
+          <div><div class="alc-ko">막걸리</div><div class="alc-detail">Makgeolli — Vinho de Arroz</div></div>
+          <span class="mlist-pr">R$60,00</span>
+        </div>
+        <div class="alc-row">
+          <span class="nbadge">05</span>
+          <div class="alc-bottle"><span style="font-size:.52rem;color:var(--paper-border);">foto</span></div>
+          <div><div class="alc-ko">맥주 (HEINEKEN)</div><div class="alc-detail">Cerveja — Heineken</div></div>
+          <span class="mlist-pr">R$20,00</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Bowl + jogakbo final -->
+<div style="background:var(--paper);overflow:hidden;">
+  <svg viewBox="0 0 900 240" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:680px;margin:2rem auto 0;display:block;opacity:.4">
+    <ellipse cx="450" cy="180" rx="240" ry="58" fill="none" stroke="#7A9898" stroke-width="1.1"/>
+    <path d="M210 180 Q240 228 450 238 Q660 228 690 180" fill="rgba(200,218,218,.14)" stroke="#7A9898" stroke-width=".9"/>
+    <ellipse cx="450" cy="124" rx="240" ry="38" fill="rgba(210,225,225,.1)" stroke="#7A9898" stroke-width="1.1"/>
+    <ellipse cx="450" cy="236" rx="60" ry="9" fill="none" stroke="#7A9898" stroke-width=".9"/>
+    <g fill="none" stroke="#6A9898" stroke-width=".9" opacity=".65">
+      <circle cx="450" cy="170" r="28"/><circle cx="450" cy="170" r="17"/><circle cx="450" cy="170" r="8.5"/>
+      <ellipse cx="450" cy="144" rx="4.8" ry="9"/><ellipse cx="450" cy="196" rx="4.8" ry="9"/>
+      <ellipse cx="423" cy="170" rx="9" ry="4.8"/><ellipse cx="477" cy="170" rx="9" ry="4.8"/>
+    </g>
+  </svg>
+  <div id="menuJogakbo" class="jogakbo" style="margin-top:0;"></div>
+</div>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="footer-main">
+    <div class="fbrand">
+      <a href="index.html" class="hdr-logo">
+        <img src="imagens/logo-flower.jpg" alt="Portal da Coreia" class="logo-img" style="width:38px;height:38px;"/>
+        <div class="logo-words"><span class="lw-main">Portal da Coreia</span><span class="lw-ko">대통 · 한식</span></div>
+      </a>
+      <p>Gastronomia coreana autêntica em Fazenda Rio Grande, PR.</p>
+    </div>
+    <div class="fcol">
+      <h4>Navegação</h4>
+      <a href="index.html">Home</a><a href="cardapio.html">Cardápio</a><a href="contato.html">Contato</a>
+    </div>
+    <div class="fcol">
+      <h4>Contato</h4>
+      <a href="tel:+554187856778">+55 41 8785‑6778</a>
+      <a href="https://wa.me/554187856778" target="_blank">WhatsApp</a>
+      <a href="mailto:portaldacoreia.restaurante@outlook.com">E-mail</a>
+      <a href="https://instagram.com/portaldacoreia_fazenda" target="_blank">@portaldacoreia_fazenda</a>
+    </div>
+  </div>
+  <div class="footer-btm">
+    <span>© 2025 Portal da Coreia · Fazenda Rio Grande, PR</span>
+    <div class="socials">
+      <a href="https://wa.me/554187856778" target="_blank" class="soc-btn">W</a>
+      <a href="https://instagram.com/portaldacoreia_fazenda" target="_blank" class="soc-btn">Ig</a>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
