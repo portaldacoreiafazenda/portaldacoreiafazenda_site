@@ -84,7 +84,7 @@ p{color:var(--ink-m);max-width:62ch}
 /* Floral watermark using logo-flower.jpg */
 .flower-wm{
   position:absolute;pointer-events:none;
-  background:url('imagens/logo-flower.jpg') center/contain no-repeat;
+  background:url('Logo Transparente.png') center/contain no-repeat;
   opacity:.05;
 }
 
@@ -145,7 +145,7 @@ p{color:var(--ink-m);max-width:62ch}
 }
 .hero-img-wrap{
   position:absolute;inset:0;
-  background:url('imagens/hero.jpg') center/cover no-repeat;
+  background:url('7.png') center/cover no-repeat;
   transform:scale(1.04);
   animation:heroZoom 18s ease-in-out infinite alternate;
 }
@@ -166,7 +166,7 @@ p{color:var(--ink-m);max-width:62ch}
 .hero-flower-wm{
   position:absolute;right:6vw;top:15%;
   width:320px;height:320px;
-  background:url('imagens/logo-flower.jpg') center/contain no-repeat;
+  background:url('Logo Transparente.png') center/contain no-repeat;
   opacity:.07;
   pointer-events:none;
   animation:floatWm 8s ease-in-out infinite;
@@ -282,7 +282,7 @@ p{color:var(--ink-m);max-width:62ch}
 .cta-sec::before{
   content:'';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
   width:500px;height:500px;
-  background:url('imagens/logo-flower.jpg') center/contain no-repeat;
+  background:url('Logo Transparente.png') center/contain no-repeat;
   opacity:.04;pointer-events:none;
 }
 .cta-sec h2{margin-bottom:.4rem}
@@ -298,7 +298,7 @@ p{color:var(--ink-m);max-width:62ch}
 }
 .menu-page-header::before{
   content:'';position:absolute;inset:0;
-  background:url('imagens/logo-flower.jpg') center/300px no-repeat;
+  background:url('Logo Transparente.png') center/300px no-repeat;
   opacity:.04;pointer-events:none;
 }
 
@@ -321,7 +321,7 @@ p{color:var(--ink-m);max-width:62ch}
 .mpanel::after{
   content:'';position:absolute;bottom:-30px;right:-20px;
   width:220px;height:180px;
-  background:url('imagens/logo-flower.jpg') center/contain no-repeat;
+  background:url('Logo Transparente.png') center/contain no-repeat;
   opacity:.05;pointer-events:none;
 }
 
